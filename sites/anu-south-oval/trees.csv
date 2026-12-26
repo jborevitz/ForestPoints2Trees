@@ -1,0 +1,19 @@
+tree,easting,northing,crown_width_m,crown_cut_by_photo_edge,crown_state,likely_type,phenology_notes
+S1,692437.1,6093867.4,18.8,True,Open,Large pale-barked eucalypt,Orange-gold leaf tips; long bark strips on the ground below
+S2,692425.3,6093869.8,13.9,False,Dense,Likely eucalypt,Olive to gold foliage
+S3,692413.5,6093862.3,13.3,False,Open,"Uncertain, fine-leaved",Olive-brown foliage with exposed reddish twigs
+S4,692404.4,6093861.0,8.0,False,Dense,"Uncertain, similar to S3",Olive-yellow foliage
+S5,692414.8,6093851.5,18.0,True,Open,"Pale-branched eucalypt, maybe more than one tree","Yellow-green foliage, many bare pale branches"
+S6,692396.3,6093851.2,7.1,False,Open,"Likely eucalypt, small",Sparse foliage at branch ends
+S7,692399.4,6093841.5,9.0,False,Open,"Likely eucalypt, small","Sparse foliage, many bare branches"
+S8,692408.6,6093835.9,5.9,True,Dense,"Broadleaf, possibly planted deciduous","Bright green, full leaf"
+S9,692394.4,6093837.6,8.0,True,Dense,Conifer-like,"Green, layered foliage"
+S10,692453.1,6093856.3,8.4,False,Dense,"Dark evergreen, uncertain","Dark green, full"
+S11,692466.0,6093857.6,12.3,True,Dense,Likely eucalypt,"Bright yellow-green, possibly newer growth"
+S12,692456.1,6093847.8,13.4,False,Dense,"Likely eucalypts, group","Yellow-green, some bare branches"
+S13,692473.1,6093854.6,12.2,False,Open,Large eucalypt,Yellow-green with bare pale limbs
+S14,692480.1,6093860.7,9.8,False,Open,Likely eucalypt,"Very sparse, mostly bare branches"
+S15,692470.4,6093865.3,5.8,False,Open,"Likely eucalypt, small",Sparse foliage
+S16,692494.8,6093857.0,10.7,False,Open,Likely eucalypt,"One side full, other side thin"
+S17,692475.8,6093880.3,13.4,True,Dense,"Fine-leaved, uncertain","Bright light green, full leaf"
+S18,692487.8,6093851.6,11.0,False,Leafless,Tree painted blue,No leaves

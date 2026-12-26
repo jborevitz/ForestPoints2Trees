@@ -1,0 +1,3 @@
+{"id": "duffy-ainslie", "name": "Duffy Ainslie", "place": "Canberra, ACT", "order": 1, "epsg": 32755,
+ "surveys": [{"date": "2026-12-23", "drone": "DJI Mini 4 Pro", "photos": 25, "angled": 0, "height_m": 55, "note": "Straight down only, wide spacing"},
+             {"date": "2026-12-26", "drone": "DJI Mini 5 Pro", "photos": 134, "angled": 42, "height_m": 38, "note": "Planned mission: overhead lines plus a loop with the camera tilted to -60 degrees"}]}

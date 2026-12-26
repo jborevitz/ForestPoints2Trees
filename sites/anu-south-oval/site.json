@@ -1,0 +1,2 @@
+{"id": "anu-south-oval", "name": "ANU South Oval", "place": "Canberra, ACT", "order": 2, "epsg": 32755,
+ "surveys": [{"date": "2026-12-23", "drone": "DJI Mini 4 Pro", "photos": 28, "angled": 0, "height_m": 40, "note": "Straight down only, about two-thirds overlap at ground level, less at treetops"}]}

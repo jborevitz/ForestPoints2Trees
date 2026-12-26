@@ -1,0 +1,13 @@
+tree,easting,northing,crown_width_m,crown_cut_by_photo_edge,crown_state,likely_type,phenology_notes
+D4,695924.4,6095894.0,15.1,False,Open,Likely eucalypt,"Grey-brown foliage, bare branches on one side"
+D5,695947.2,6095883.9,12.2,False,Open,Pale-branched eucalypt,Silver-grey foliage in clumps
+D6,695938.3,6095886.7,7.7,False,Dense,Likely eucalypt,"Blue-green, full"
+D7,695928.5,6095883.1,11.2,False,Dense,Likely eucalypt,"Silver-green, full"
+D8,695913.4,6095882.7,9.4,True,Dense,Likely eucalypt,"Blue-green, full"
+D9,695941.4,6095904.4,16.2,False,Browned,Likely eucalypt,Very open; pinkish-brown leaves; yellow clumps below or in crown
+D10,695956.1,6095879.4,11.2,False,Browned,Likely eucalypt,Mostly brown foliage; may be dying
+D11,695955.6,6095863.3,11.3,True,Leafless,Dead tree,"No leaves; dark, possibly burnt wood"
+D12,695925.0,6095865.7,4.3,False,Dense,Possibly cherry ballart,"Bright green, full"
+D13,695968.1,6095885.7,4.8,False,Dense,Possibly cherry ballart,"Bright green, full"
+D14,695976.1,6095883.4,9.2,True,Dense,Likely eucalypt,"Yellow-green, full"
+D15,695955.9,6095893.8,8.1,True,Dense,Likely eucalypt,"Yellow-green, full"

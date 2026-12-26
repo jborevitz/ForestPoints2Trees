@@ -1,0 +1,432 @@
+[
+ {
+  "id": "duffy-ainslie",
+  "name": "Duffy Ainslie",
+  "place": "Canberra, ACT",
+  "order": 1,
+  "epsg": 32755,
+  "surveys": [
+   {
+    "date": "2026-12-23",
+    "drone": "DJI Mini 4 Pro",
+    "photos": 25,
+    "angled": 0,
+    "height_m": 55,
+    "note": "Straight down only, wide spacing"
+   },
+   {
+    "date": "2026-12-26",
+    "drone": "DJI Mini 5 Pro",
+    "photos": 134,
+    "angled": 42,
+    "height_m": 38,
+    "note": "Planned mission: overhead lines plus a loop with the camera tilted to -60 degrees"
+   }
+  ],
+  "trees": {
+   "D4": {
+    "type": "Likely eucalypt",
+    "crown": "Open",
+    "notes": "Grey-brown foliage, bare branches on one side",
+    "width": 15.1,
+    "h": {
+     "2026-12-23": 15.91,
+     "2026-12-26": 16.46
+    },
+    "cover": {
+     "2026-12-23": 0.33,
+     "2026-12-26": 0.78
+    }
+   },
+   "D5": {
+    "type": "Pale-branched eucalypt",
+    "crown": "Open",
+    "notes": "Silver-grey foliage in clumps",
+    "width": 12.2,
+    "h": {
+     "2026-12-23": 15.02,
+     "2026-12-26": 16.66
+    },
+    "cover": {
+     "2026-12-23": 0.46,
+     "2026-12-26": 0.66
+    }
+   },
+   "D6": {
+    "type": "Likely eucalypt",
+    "crown": "Dense",
+    "notes": "Blue-green, full",
+    "width": 7.7,
+    "h": {
+     "2026-12-23": 11.86,
+     "2026-12-26": 13.4
+    },
+    "cover": {
+     "2026-12-23": 0.71,
+     "2026-12-26": 0.95
+    }
+   },
+   "D7": {
+    "type": "Likely eucalypt",
+    "crown": "Dense",
+    "notes": "Silver-green, full",
+    "width": 11.2,
+    "h": {
+     "2026-12-23": 9.82,
+     "2026-12-26": 10.87
+    },
+    "cover": {
+     "2026-12-23": 0.71,
+     "2026-12-26": 0.78
+    }
+   },
+   "D8": {
+    "type": "Likely eucalypt",
+    "crown": "Dense",
+    "notes": "Blue-green, full",
+    "width": 9.4,
+    "h": {
+     "2026-12-23": 10.48,
+     "2026-12-26": 11.58
+    },
+    "cover": {
+     "2026-12-23": 0.5,
+     "2026-12-26": 0.81
+    }
+   },
+   "D9": {
+    "type": "Likely eucalypt",
+    "crown": "Browned",
+    "notes": "Very open; pinkish-brown leaves; yellow clumps below or in crown",
+    "width": 16.2,
+    "h": {
+     "2026-12-23": 10.36,
+     "2026-12-26": 15.25
+    },
+    "cover": {
+     "2026-12-23": 0.16,
+     "2026-12-26": 0.61
+    }
+   },
+   "D10": {
+    "type": "Likely eucalypt",
+    "crown": "Browned",
+    "notes": "Mostly brown foliage; may be dying",
+    "width": 11.2,
+    "h": {
+     "2026-12-23": 12.82,
+     "2026-12-26": 15.51
+    },
+    "cover": {
+     "2026-12-23": 0.19,
+     "2026-12-26": 0.62
+    }
+   },
+   "D11": {
+    "type": "Dead tree",
+    "crown": "Leafless",
+    "notes": "No leaves; dark, possibly burnt wood",
+    "width": 11.3,
+    "h": {
+     "2026-12-23": 5.23,
+     "2026-12-26": 9.17
+    },
+    "cover": {
+     "2026-12-23": 0.78,
+     "2026-12-26": 0.15
+    }
+   },
+   "D12": {
+    "type": "Possibly cherry ballart",
+    "crown": "Dense",
+    "notes": "Bright green, full",
+    "width": 4.3,
+    "h": {
+     "2026-12-23": 9.05,
+     "2026-12-26": 9.46
+    },
+    "cover": {
+     "2026-12-23": 0.84,
+     "2026-12-26": 1.0
+    }
+   },
+   "D13": {
+    "type": "Possibly cherry ballart",
+    "crown": "Dense",
+    "notes": "Bright green, full",
+    "width": 4.8,
+    "h": {
+     "2026-12-23": 9.41,
+     "2026-12-26": 8.51
+    },
+    "cover": {
+     "2026-12-23": 0.91,
+     "2026-12-26": 0.97
+    }
+   },
+   "D14": {
+    "type": "Likely eucalypt",
+    "crown": "Dense",
+    "notes": "Yellow-green, full",
+    "width": 9.2,
+    "h": {
+     "2026-12-23": 11.33,
+     "2026-12-26": 11.04
+    },
+    "cover": {
+     "2026-12-23": 0.54,
+     "2026-12-26": 0.84
+    }
+   },
+   "D15": {
+    "type": "Likely eucalypt",
+    "crown": "Dense",
+    "notes": "Yellow-green, full",
+    "width": 8.1,
+    "h": {
+     "2026-12-23": 12.66,
+     "2026-12-26": 13.8
+    },
+    "cover": {
+     "2026-12-23": 0.56,
+     "2026-12-26": 0.86
+    }
+   }
+  }
+ },
+ {
+  "id": "anu-south-oval",
+  "name": "ANU South Oval",
+  "place": "Canberra, ACT",
+  "order": 2,
+  "epsg": 32755,
+  "surveys": [
+   {
+    "date": "2026-12-23",
+    "drone": "DJI Mini 4 Pro",
+    "photos": 28,
+    "angled": 0,
+    "height_m": 40,
+    "note": "Straight down only, about two-thirds overlap at ground level, less at treetops"
+   }
+  ],
+  "trees": {
+   "S1": {
+    "type": "Large pale-barked eucalypt",
+    "crown": "Open",
+    "notes": "Orange-gold leaf tips; long bark strips on the ground below",
+    "width": 18.8,
+    "h": {
+     "2026-12-23": 14.58
+    },
+    "cover": {
+     "2026-12-23": 0.46
+    }
+   },
+   "S2": {
+    "type": "Likely eucalypt",
+    "crown": "Dense",
+    "notes": "Olive to gold foliage",
+    "width": 13.9,
+    "h": {
+     "2026-12-23": 16.68
+    },
+    "cover": {
+     "2026-12-23": 0.53
+    }
+   },
+   "S3": {
+    "type": "Uncertain, fine-leaved",
+    "crown": "Open",
+    "notes": "Olive-brown foliage with exposed reddish twigs",
+    "width": 13.3,
+    "h": {
+     "2026-12-23": 12.72
+    },
+    "cover": {
+     "2026-12-23": 0.59
+    }
+   },
+   "S4": {
+    "type": "Uncertain, similar to S3",
+    "crown": "Dense",
+    "notes": "Olive-yellow foliage",
+    "width": 8.0,
+    "h": {
+     "2026-12-23": 13.18
+    },
+    "cover": {
+     "2026-12-23": 0.29
+    }
+   },
+   "S5": {
+    "type": "Pale-branched eucalypt, maybe more than one tree",
+    "crown": "Open",
+    "notes": "Yellow-green foliage, many bare pale branches",
+    "width": 18.0,
+    "h": {
+     "2026-12-23": 16.69
+    },
+    "cover": {
+     "2026-12-23": 0.11
+    }
+   },
+   "S6": {
+    "type": "Likely eucalypt, small",
+    "crown": "Open",
+    "notes": "Sparse foliage at branch ends",
+    "width": 7.1,
+    "h": {
+     "2026-12-23": 6.37
+    },
+    "cover": {
+     "2026-12-23": 0.44
+    }
+   },
+   "S7": {
+    "type": "Likely eucalypt, small",
+    "crown": "Open",
+    "notes": "Sparse foliage, many bare branches",
+    "width": 9.0,
+    "h": {
+     "2026-12-23": 11.63
+    },
+    "cover": {
+     "2026-12-23": 0.51
+    }
+   },
+   "S8": {
+    "type": "Broadleaf, possibly planted deciduous",
+    "crown": "Dense",
+    "notes": "Bright green, full leaf",
+    "width": 5.9,
+    "h": {
+     "2026-12-23": 8.7
+    },
+    "cover": {
+     "2026-12-23": 0.73
+    }
+   },
+   "S9": {
+    "type": "Conifer-like",
+    "crown": "Dense",
+    "notes": "Green, layered foliage",
+    "width": 8.0,
+    "h": {
+     "2026-12-23": 11.71
+    },
+    "cover": {
+     "2026-12-23": 0.58
+    }
+   },
+   "S10": {
+    "type": "Dark evergreen, uncertain",
+    "crown": "Dense",
+    "notes": "Dark green, full",
+    "width": 8.4,
+    "h": {
+     "2026-12-23": 15.04
+    },
+    "cover": {
+     "2026-12-23": 0.85
+    }
+   },
+   "S11": {
+    "type": "Likely eucalypt",
+    "crown": "Dense",
+    "notes": "Bright yellow-green, possibly newer growth",
+    "width": 12.3,
+    "h": {
+     "2026-12-23": 21.18
+    },
+    "cover": {
+     "2026-12-23": 0.26
+    }
+   },
+   "S12": {
+    "type": "Likely eucalypts, group",
+    "crown": "Dense",
+    "notes": "Yellow-green, some bare branches",
+    "width": 13.4,
+    "h": {
+     "2026-12-23": 19.62
+    },
+    "cover": {
+     "2026-12-23": 0.24
+    }
+   },
+   "S13": {
+    "type": "Large eucalypt",
+    "crown": "Open",
+    "notes": "Yellow-green with bare pale limbs",
+    "width": 12.2,
+    "h": {
+     "2026-12-23": 22.03
+    },
+    "cover": {
+     "2026-12-23": 0.18
+    }
+   },
+   "S14": {
+    "type": "Likely eucalypt",
+    "crown": "Open",
+    "notes": "Very sparse, mostly bare branches",
+    "width": 9.8,
+    "h": {
+     "2026-12-23": 6.91
+    },
+    "cover": {
+     "2026-12-23": 0.5
+    }
+   },
+   "S15": {
+    "type": "Likely eucalypt, small",
+    "crown": "Open",
+    "notes": "Sparse foliage",
+    "width": 5.8,
+    "h": {
+     "2026-12-23": 9.48
+    },
+    "cover": {
+     "2026-12-23": 0.6
+    }
+   },
+   "S16": {
+    "type": "Likely eucalypt",
+    "crown": "Open",
+    "notes": "One side full, other side thin",
+    "width": 10.7,
+    "h": {
+     "2026-12-23": 7.99
+    },
+    "cover": {
+     "2026-12-23": 0.33
+    }
+   },
+   "S17": {
+    "type": "Fine-leaved, uncertain",
+    "crown": "Dense",
+    "notes": "Bright light green, full leaf",
+    "width": 13.4,
+    "h": {
+     "2026-12-23": 9.51
+    },
+    "cover": {
+     "2026-12-23": 0.12
+    }
+   },
+   "S18": {
+    "type": "Tree painted blue",
+    "crown": "Leafless",
+    "notes": "No leaves",
+    "width": 11.0,
+    "h": {
+     "2026-12-23": 7.94
+    },
+    "cover": {
+     "2026-12-23": 0.02
+    }
+   }
+  }
+ }
+]

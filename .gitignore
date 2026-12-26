@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.DS_Store
+.venv/
+work/
+*.las
+*.laz
+*.MP4
+*.JPG
+*.DNG
