@@ -85,6 +85,19 @@ def test_mesh_and_web_export(survey, tmp_path):
     assert json.loads((tmp_path / "s.json").read_text())["trees"][0][0] == "A"
 
 
+def test_shared_centre_keeps_trees_still(survey, tmp_path):
+    """Two surveys covering different ground must put a tree, and its points, in the same place."""
+    P, rgb, h = survey
+    kw = dict(centre=(1., 2., 3.), ground=lambda xy: SLOPE * xy[:, 0], height_step=1 / 6, height_max=35)
+    out = []
+    for name, k in (("a", np.ones(len(P), bool)), ("b", P[:, 0] > -4)):
+        j = web.export(tmp_path, name, P[k], rgb[k], h[k], (0, 0, 0), [("B", 8., 3., 6., 6.)], n_tall=10**6, n_low=10**6, **kw)
+        q = np.frombuffer((tmp_path / f"{name}.bin").read_bytes(), "<u2", 4 * j["n"]).reshape(-1, 4)[:, :3] / 65535 * j["scale"] + j["off"]
+        out.append((j["trees"], q[q[:, 0] > -4].max(0)))
+        assert np.abs(q.max(0) + kw["centre"] - P[k].max(0)).max() < .01
+    assert out[0][0] == out[1][0] and np.abs(out[0][1] - out[1][1]).max() < .01
+
+
 def test_las_round_trip(survey, tmp_path):
     P, rgb, _ = survey
     o = (695800, 6095800, 0)

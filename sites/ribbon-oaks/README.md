@@ -1,6 +1,6 @@
 # Ribbon Oaks, Avonside NSW
 
-Four flights with a DJI Mini 5 Pro on 27 December 2026. **No 3D cloud or tree measurements yet**, so the site is not in the viewer. The next job, a viewer comparing the 2018 LiDAR with these photos, is set out in [HANDOFF.md](HANDOFF.md).
+Four flights with a DJI Mini 5 Pro on 27 December 2026. **The 2018 LiDAR is in the viewer** on the branch `ribbon-oaks-viewer`. There is no drone cloud yet: that needs the photos from Justin's Mac. What is left is in [HANDOFF.md](HANDOFF.md).
 
 ## Lined up with the 2018 LiDAR
 
@@ -64,13 +64,15 @@ To name a tree, photograph its bark, stem and leaf clusters from about 5 to 10 m
 2. Set aside take-off, landing, hovering and hand-flown shots.
 3. Fill in `actual_photos` and the exact times in `flights.csv`.
 4. Process flights 2 and 3 together. Straight-down and angled photos of the same trees are what gave good crowns at Duffy Ainslie.
-5. Add `site.json` (EPSG 32755), `trees.csv` and the survey, then run `scripts/build_index.py`. Do not add `site.json` earlier: the viewer lists every site that has one.
+5. Add the survey to `site.json`, then run `scripts/build_index.py`. This site is in EPSG 28355, to match the LiDAR.
 
 These flights were higher and faster than the settings in [docs/FLIGHTS.md](../../docs/FLIGHTS.md) (about 38 m, 2 m/s), so expect less detail per tree. Crop out the house pad before publishing any point cloud.
 
 ## Files
 
 - `flights.csv`: one row per flight
+- `ribbon_oaks_cameras_2026-12-27.csv`: solved camera positions for 248 photos, already fitted to the LiDAR
+- `site.json`, `trees.csv`, `measurements.csv`: what the viewer reads. The last two are written by `scripts/ribbon_oaks.py`; tree numbers are pylidarterrain crown rows
 - `species_names.csv`: trees named so far, by crown number
 - `missions/`: DJI Fly plans. To fly one again, rename it to match a dummy plan. **Take off from the same place**: heights count from the launch point. Check trees and power lines first.
 

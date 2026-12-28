@@ -6,11 +6,21 @@ Written 29 December 2026.
 
 Add **Ribbon Oaks** to the viewer in `docs/index.html`, as a tab straight after Duffy Ainslie. It should switch between **LiDAR 2018** and **Drone, 27 December 2026** while the camera stays put, the way the two Duffy Ainslie dates do. Fly around, compare, and tap a numbered tree for its details.
 
+## Progress
+
+**Step 1 is done** (29 December 2026, branch `ribbon-oaks-viewer`): the LiDAR is in its own tab, with 734 numbered crowns. **Next is step 2, the 100 m patch**, which needs the photos.
+
+- `scripts/ribbon_oaks.py` holds what both surveys must share: one centre, one ground surface (LiDAR class 2), one mapped area and one tree list. Export the drone cloud with `Site(...).export("2026-12-27", ...)` and nothing will move when switching.
+- Checked with a stand-in second survey: the view and labels stay put. `tests/test_core.py` covers the shared centre.
+- The mapped area is where three or more photos look, 27.8 ha. The house pad, loop drive, tank and parking are cut out (E 653767 to 653884, N 5966566 to 5966658), as is a 12 m margin round LiDAR buildings. **Check the photos for vehicles parked elsewhere.**
+- The LiDAR's GPS times fall on 16 February 2018 UTC, but the file header labels them as another time type. The viewer says "February 2018" until that is confirmed.
+- Tree 112 has no entry in `species_names.csv`, so it shows a number only.
+
 ## What exists
 
 | What | Where |
 |---|---|
-| Camera positions, 248 photos | `ribbon_oaks_cameras_2026-12-27.csv`, given to Justin on 29 December. If it is not in this folder, ask him to attach it |
+| Camera positions, 248 photos | `ribbon_oaks_cameras_2026-12-27.csv` here |
 | 2018 LiDAR, clipped to the farm | [pylidarterrain](https://github.com/jborevitz/pylidarterrain), `data/point_clouds/avonside_Berridale201802_ELVIS_clip.laz` |
 | 3,027 crowns | pylidarterrain, `examples/avonside_vegetation/data/avonside_tree_crowns_2018.csv`. **Tree number = row number, starting at 1 after the header** |
 | Species names so far | `species_names.csv` here |
