@@ -26,6 +26,9 @@ BOX = (653600., 654700., 5966200., 5966900.)  # working window, larger than the 
 LIDAR = "2018-02"
 # House pad, loop drive, water tank and parking (from the February 2026 drone scan): not published
 PRIVATE = [(653767., 653884., 5966566., 5966658.)]
+# Built or parked there by December 2026, found by looking down on the drone photos. Never publish
+NOT_PUBLIC_2026 = [(653755., 653822., 5966776., 5966834.),   # second house, shed, tanks, vehicles
+                   (653825., 653836., 5966588., 5966600.)]   # vehicles beside the slab
 CELL = 2.
 
 
@@ -85,6 +88,13 @@ class Site:
         i, j = ((np.asarray(y) - BOX[2]) // CELL).astype(int), ((np.asarray(x) - BOX[0]) // CELL).astype(int)
         ok = (i >= 0) & (j >= 0) & (i < area.shape[0]) & (j < area.shape[1])
         return ok & area[i.clip(0, area.shape[0] - 1), j.clip(0, area.shape[1] - 1)]
+
+    def public_2026(s, x, y, pad=False):
+        """What the 2026 drone cloud may show. pad=True adds the house pad, site cut and slab."""
+        ok = s.inside(x, y, s.mapped if pad else s.area)
+        for x0, x1, y0, y1 in NOT_PUBLIC_2026:
+            ok = ok & ~((x > x0) & (x < x1) & (y > y0) & (y < y1))
+        return ok
 
     def rows(s):
         """(number, x, y, 2018 height, crown width). Labels use these in every survey, so they never move."""

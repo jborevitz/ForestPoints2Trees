@@ -5,8 +5,8 @@
 
 Uses the solved cameras as they are and builds the whole mapped area. Every step is saved in
 OUT_FOLDER as it finishes, so a stopped run carries on. Use a new OUT_FOLDER after changing
-settings. The tiles include the house pad, slab and site cut, for work on bare soil. `load` with
-`Site.inside` leaves them and the buildings out: use that for the trees.
+settings. The tiles include everything mapped. Pass `Site.public_2026` to `load` for anything that
+other people will see: it leaves out the houses, sheds, tanks and vehicles.
 """
 import sys
 import time
@@ -123,13 +123,15 @@ def tiles(s, folder, out, log=print, margin=6):
             log(f"tile {x}_{y}: {ok.sum()} points", flush=True)
 
 
-def load(folder, keep=None):
-    """(P relative to CENTRE, rgb, seen, height above the LiDAR ground). keep: (easting, northing) -> bool."""
-    parts = []
+def load(folder, keep=None, share=1., seed=5):
+    """(P relative to CENTRE, rgb, seen, height above the LiDAR ground).
+    keep: (easting, northing) -> bool. share: random part of the points to load."""
+    parts, rng = [], np.random.default_rng(seed)
     for f in sorted(Path(folder).glob("[-0-9]*.npz")):
         d = np.load(f)
         P = d["P"]
-        k = np.ones(len(P), bool) if keep is None else keep(P[:, 0] + C[0], P[:, 1] + C[1])
+        k = np.ones(len(P), bool) if keep is None else keep(P[:, 0].astype(float) + C[0], P[:, 1].astype(float) + C[1])
+        k &= rng.random(len(P)) < share
         parts.append([P[k], d["rgb"][k], d["seen"][k], d["h"][k]])
     return [np.concatenate(v) for v in zip(*parts)]
 
@@ -141,4 +143,4 @@ if __name__ == "__main__":
     s.keep_images = 8
     points(s, X, out / "points", lambda x, y: site.inside(x + C[0], y + C[1], site.mapped))
     tiles(s, out / "points", out / "tiles")
-    print(len(load(out / "tiles", site.inside)[0]), "points")
+    print(len(load(out / "tiles", site.public_2026)[0]), "points")
