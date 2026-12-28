@@ -13,7 +13,7 @@
 
 Overlap at the **treetops** is what counts. They are much closer to the camera than the ground.
 
-Before take-off set: photo mode, timed shot 2 s, 4:3, 12 MP, shutter 1/1000 s or faster, fixed white balance, manual focus once focused on the trees. Start the timed photos **before** the route.
+Before take-off set: photo mode, timed shot 2 s, 4:3, 12 MP, shutter 1/1000 s or faster, fixed white balance, manual focus once focused on the trees. Start the timed photos **before** the route. **Check the zoom reads 1x**: a house pad flight on 27 December 2026 was taken at 2x by mistake.
 
 For phenology, repeat the same route at the same time of day, in similar light.
 

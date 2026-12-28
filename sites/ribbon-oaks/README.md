@@ -11,18 +11,20 @@ Four flights with a DJI Mini 5 Pro on 27 December 2026. **The photos have not be
 
 ## Photos found so far
 
-Sorted on 28 December 2026 from 307 photos in two folders. Times are from the photos.
+Sorted on 28 December 2026 from 304 different photos (307 files, three of them duplicates). Times are from the photos.
 
 | # | Flight | On route | Extras set aside | First to last photo |
 |---|---|---|---|---|
 | 1 | House pad | 39 | 0 | 12:05:45 to 12:07:52 |
 | 2 | Upper farm, straight down | none found | | |
 | 3 | Upper farm, angled | 170 | 2 | 11:54:33 to 12:00:13 |
-| 4 | Upper forest, angled | 92 | 4 | 13:26:28 to 13:29:24 |
+| 4 | Upper forest, angled | 89 | 4 | 13:26:28 to 13:29:24 |
 
 - **All three sets are partial.** Photo numbers run from 0449 to 0950, so 0001 to 0448, 0620 to 0693 and 0739 to 0856 may still be on the drone.
 - The house pad photos match the **147-waypoint plan** (median 0.7 m from its waypoints, which take a photo each). They were taken after the angled farm flight, not in the morning window, so they may be a second run.
-- Flights 1 and 3 have lost DJI's camera angle and height above launch. Time and GPS survived. Copy the originals straight from the card to keep them.
+- **38 of the 39 house pad photos were taken at 2x zoom.** Do not process them with the other flights as if they had the same lens setting.
+- **The drone's compass was about 16 degrees off on flight 4** and about 5 degrees on flight 3. Use camera directions solved from the photos, not the recorded yaw.
+- Full originals are in hand for flight 4 and for 117 of the 170 photos of flight 3 (0449 to 0565). The rest of flight 3 and all of flight 1 are smaller copies, full resolution but without DJI's camera angle and height above launch.
 - The drone's absolute height reads about 132 m above LiDAR (AHD) height on flights 3 and 4. Subtract it before comparing with LiDAR.
 
 ## What is known and what is not
