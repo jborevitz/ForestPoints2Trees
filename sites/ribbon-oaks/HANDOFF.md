@@ -8,7 +8,7 @@ Add **Ribbon Oaks** to the viewer in `docs/index.html`, as a tab straight after 
 
 ## Progress
 
-**Step 1 is done** (29 December 2026, branch `ribbon-oaks-viewer`): the LiDAR is in its own tab, with 734 numbered crowns. **Next is step 2, the 100 m patch**, which needs the photos.
+**Step 1 is done** (live since 29 December 2026): the LiDAR is in its own tab, with 734 numbered crowns. **Next is step 2, the 100 m patch**, which needs the photos.
 
 - `scripts/ribbon_oaks.py` holds what both surveys must share: one centre, one ground surface (LiDAR class 2), one mapped area and one tree list. Export the drone cloud with `Site(...).export("2026-12-27", ...)` and nothing will move when switching.
 - Checked with a stand-in second survey: the view and labels stay put. `tests/test_core.py` covers the shared centre.
