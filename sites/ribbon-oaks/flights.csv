@@ -1,0 +1,5 @@
+order,flight,date,time_window_local,launch,launch_ground_m,mission,waypoints,speed_ms,camera_pitch_deg,above_launch_min_m,above_launch_max_m,above_ground_min_m,above_ground_max_m,route_m,planned_min,planned_photos,actual_photos
+1,House pad,2026-12-27,10:48-11:21,cement pad,1191,1_house_pad_34wp.kmz,34,4.0,-90,46,67,61,64,2133,12,267,
+2,"Upper farm, straight down",2026-12-27,11:22-12:56,cement pad,1191,2_upper_farm_down_27wp.kmz,27,10.0,-90,43,100,91,103,2658,7,133,
+3,"Upper farm, angled",2026-12-27,11:22-12:56,cement pad,1191,3_upper_farm_angled_42wp.kmz,42,8.0,-50,13,75,67,73,3691,11,231,
+4,"Upper forest, angled",2026-12-27,after 13:20,forest clearing,1129,4_upper_forest_angled_14wp.kmz,14,6.0,-50,60,108,74,114,1180,5,98,

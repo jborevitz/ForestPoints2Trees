@@ -22,6 +22,7 @@ This work is part of an ARC Discovery Grant (DP27) to Borevitz, Bragg, Andrew an
 |---|---|---|
 | **Duffy Ainslie**, Canberra | 23 and 26 December 2026 | Eucalypt woodland. The same trees before and after we improved the flight plan |
 | **ANU South Oval**, Canberra | 23 December 2026 | Large trees beside a pond, including the blue-painted tree |
+| **Ribbon Oaks**, Avonside NSW | 27 December 2026 | Four flights over farm and forest, [not processed yet](sites/ribbon-oaks/README.md) |
 
 More sites will be added. Each one gets its own folder in `sites/` and its own tab in the viewer.
 
