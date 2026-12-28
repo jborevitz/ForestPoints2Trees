@@ -21,7 +21,7 @@ This work is part of an ARC Discovery Grant (DP27) to Borevitz, Bragg, Andrew an
 | Site | Surveys | What it shows |
 |---|---|---|
 | **Duffy Ainslie**, Canberra | 23 and 26 December 2026 | Eucalypt woodland. The same trees before and after we improved the flight plan |
-| **Ribbon Oaks**, Avonside NSW | 27 December 2026 | Farm and forest. Photos [lined up with 2018 LiDAR](sites/ribbon-oaks/README.md), which is in the viewer; no drone cloud yet |
+| **Ribbon Oaks**, Avonside NSW | 27 December 2026 | Farm and forest. Photos [lined up with 2018 LiDAR](sites/ribbon-oaks/README.md), which is in the viewer with a 100 m drone test patch |
 | **ANU South Oval**, Canberra | 23 December 2026 | Large trees beside a pond, including the blue-painted tree |
 
 More sites will be added. Each one gets its own folder in `sites/` and its own tab in the viewer.

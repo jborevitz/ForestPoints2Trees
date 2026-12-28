@@ -8,7 +8,7 @@ Add **Ribbon Oaks** to the viewer in `docs/index.html`, as a tab straight after 
 
 ## Progress
 
-**Step 1 is done** (live since 29 December 2026): the LiDAR is in its own tab, with 734 numbered crowns. **Step 2, the 100 m patch, is built and waiting for Justin's yes** (branch `ribbon-oaks-drone`). Step 3 has not started.
+**Step 1 is done** (live since 29 December 2026): the LiDAR is in its own tab, with 734 numbered crowns. **Step 2, the 100 m patch, is approved and live** (Justin, 29 December 2026). **Next is step 3, the whole area**, which he has also approved: it runs on his Mac, about 2 to 3 hours (an estimate). Show him the result, and check the photos for vehicles, before it goes public. `scripts/add_patch.py` moved the patch from the review file into the viewer.
 
 Patch results (E 654205 to 654305, N 5966493 to 5966593, 78 photos, 6.4 million points):
 
