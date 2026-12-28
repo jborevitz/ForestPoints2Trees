@@ -24,7 +24,7 @@ The labels for the septic parts are a reading of the photos. Ask Justin to confi
 - **27 December 2026 cloud:** the whole-area run keeps the pad, slab and septic area in its tiles (`scripts/ribbon_oaks_drone.py`, `Site.mapped`). Tiles `-3_0`, `-4_0`, `-3_1` and `-4_1` cover it. They are on the Mac only.
 - **16 February 2026 drone cloud:** `data/point_clouds/avonside_drone_2026-02-16_10cm.laz` in pylidarterrain. **It covers these areas**, at about 80 to 120 points per square metre, except the last 2 to 3 m of the trenches (it stops at N 5966719.5). So two surveys ten months apart already exist. How well it lines up with the 2018 heights is not checked.
 - **February 2018 LiDAR:** the ground before the build, about 0.6 points per square metre.
-- **House pad flight, 27 December:** 39 straight-down photos, 38 at 2x zoom. Closest view of the site cut, but they have no solved cameras.
+- **House pad flight, 27 December:** 39 straight-down photos, 38 at 2x zoom, plus **26 more found on 29 December** (0824 to 0850 without 0826, 12:13:04 to 12:14:36, 2x zoom, 48 to 68 m above launch), in `part4-20261228T233644Z-1-001.zip` in `Documents/FarmDroneDec26shots2`. They run west over the site cut and loop drive, then back east. Closest view of the bare soil, but no solved cameras.
 
 ## First steps
 
@@ -39,7 +39,8 @@ These would help here most. Numbers are the four digits after the time in the fi
 
 - **0620 to 0693:** rest of the angled top farm flight
 - **0001 to 0448:** should include the straight-down top farm flight
-- **0739 to 0856:** probably the rest of the house pad flight, then the start of the forest flight
+- **0739 to 0823:** by time, more of the house pad flight. 0826 is missing too
+- **0851 to 0856:** not known
 
 They need cameras solved against the 248 fixed ones, which must not move.
 
