@@ -74,14 +74,17 @@ class Site:
         a = ndi.binary_opening(ndi.binary_closing(np.pad(seen.reshape(X.shape) >= 3, 9), iterations=8), iterations=3)[9:-9, 9:-9]
         lab, _ = ndi.label(a)
         a = ndi.binary_fill_holes(lab == np.bincount(lab[lab > 0]).argmax())
+        s.mapped = a.copy()                    # with the house pad and buildings: for the bare-soil work
         for x0, x1, y0, y1 in PRIVATE + [(b[0] - 12, b[0] + 12, b[1] - 12, b[1] + 12) for b in buildings]:
             a &= ~((X > x0 - CELL / 2) & (X < x1 + CELL / 2) & (Y > y0 - CELL / 2) & (Y < y1 + CELL / 2))
         return a
 
-    def inside(s, x, y):
+    def inside(s, x, y, area=None):
+        """True inside the mapped area. area=s.mapped: with the house pad and buildings."""
+        area = s.area if area is None else area
         i, j = ((np.asarray(y) - BOX[2]) // CELL).astype(int), ((np.asarray(x) - BOX[0]) // CELL).astype(int)
-        ok = (i >= 0) & (j >= 0) & (i < s.area.shape[0]) & (j < s.area.shape[1])
-        return ok & s.area[i.clip(0, s.area.shape[0] - 1), j.clip(0, s.area.shape[1] - 1)]
+        ok = (i >= 0) & (j >= 0) & (i < area.shape[0]) & (j < area.shape[1])
+        return ok & area[i.clip(0, area.shape[0] - 1), j.clip(0, area.shape[1] - 1)]
 
     def rows(s):
         """(number, x, y, 2018 height, crown width). Labels use these in every survey, so they never move."""
