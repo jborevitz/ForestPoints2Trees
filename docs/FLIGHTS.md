@@ -19,7 +19,9 @@ For phenology, repeat the same route at the same time of day, in similar light.
 
 ## Storage
 
-An old Class 10 card could not keep up and the gap between photos grew from 2 to 5 seconds. Use a V30 / U3 / A2 card or the drone's internal memory.
+An old Class 10 card could not keep up and the gap between photos grew from 2 to 5 seconds. Use a fast V30 / U3 / A2 microSD card.
+
+**Before every flight, set the drone to save to the card, not its internal memory.** Getting files off the Mini 5 Pro's internal memory is slow and awkward (Ribbon Oaks, 27 December 2026). Take the card out and copy the original files with a card reader. Photos exported another way lost DJI's camera angle and height above launch.
 
 ## Loading a plan into DJI Fly from an iPhone
 

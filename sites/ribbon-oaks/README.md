@@ -9,13 +9,29 @@ Four flights with a DJI Mini 5 Pro on 27 December 2026. **The photos have not be
 | 3 | Upper farm | 11:22-12:56 | -50° | 67-73 m | 8 m/s | 11 min | about 230 |
 | 4 | Upper forest | after 13:20 | -50° | 74-114 m | 6 m/s | 5 min | about 100 |
 
+## Photos found so far
+
+Sorted on 28 December 2026 from 307 photos in two folders. Times are from the photos.
+
+| # | Flight | On route | Extras set aside | First to last photo |
+|---|---|---|---|---|
+| 1 | House pad | 39 | 0 | 12:05:45 to 12:07:52 |
+| 2 | Upper farm, straight down | none found | | |
+| 3 | Upper farm, angled | 170 | 2 | 11:54:33 to 12:00:13 |
+| 4 | Upper forest, angled | 92 | 4 | 13:26:28 to 13:29:24 |
+
+- **All three sets are partial.** Photo numbers run from 0449 to 0950, so 0001 to 0448, 0620 to 0693 and 0739 to 0856 may still be on the drone.
+- The house pad photos match the **147-waypoint plan** (median 0.7 m from its waypoints, which take a photo each). They were taken after the angled farm flight, not in the morning window, so they may be a second run.
+- Flights 1 and 3 have lost DJI's camera angle and height above launch. Time and GPS survived. Copy the originals straight from the card to keep them.
+- The drone's absolute height reads about 132 m above LiDAR (AHD) height on flights 3 and 4. Subtract it before comparing with LiDAR.
+
 ## What is known and what is not
 
 - The pilot confirmed that all four were flown, in this order.
 - Times are the **window** each flight fell in, worked out from messages that day. The windows for 2 and 3 are inferred. Exact times are in the photos.
-- Heights, speeds, times and photo counts are from the **plans**, not from the photos. `actual_photos` in [flights.csv](flights.csv) is blank until they are counted.
+- Heights, speeds, times and photo counts are from the **plans**, not from the photos. `actual_photos` in [flights.csv](flights.csv) counts on-route photos found so far.
 - Heights above ground use 2018 LiDAR. Height above launch assumes take-off from about 1191 m (cement pad, flights 1-3) and 1129 m (clearing at -36.43473, 148.72074, flight 4).
-- Two versions of the house pad plan were loaded that morning. The 34-waypoint one is the likelier, but it is not confirmed. The 147-waypoint one is kept as well.
+- Two versions of the house pad plan were loaded that morning. The photos found so far match the 147-waypoint one.
 - Photos were on a 2-second timer. After flight 1 the drone hovered at the last point and kept taking photos, so expect extras. There is also a short scenic video.
 - Eva's pond and the lower forest: no flight recorded.
 
