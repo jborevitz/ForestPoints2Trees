@@ -27,6 +27,19 @@ Sorted on 28 December 2026 from 304 different photos (307 files, three of them d
 - Full originals are in hand for flight 4 and for 117 of the 170 photos of flight 3 (0449 to 0565). The rest of flight 3 and all of flight 1 are smaller copies, full resolution but without DJI's camera angle and height above launch.
 - The drone's absolute height reads about 132 m above LiDAR (AHD) height on flights 3 and 4. Subtract it before comparing with LiDAR.
 
+## Species: what each distance can show
+
+**Species ID needs much closer photos.** The 27 December photos show about 4 cm per pixel, too coarse for bark or leaves. From a distance, and above all from satellite, we see stress and phenology. Those map season and microclimate rather than species (Justin Borevitz, 29 December 2026).
+
+Justin named 12 trees from these photos, in [species_names.csv](species_names.csv). The `basis` column says how sure each name is. None has been checked on the ground.
+
+- **Top farm, above about 1,150 m:** a mix of snow gum (*Eucalyptus pauciflora*) clusters, many died back with small new shoots, and large candlebarks (*E. rubida*).
+- **Below about 1,150 m:** mostly ribbon gum (*E. viminalis*), a close relative of candlebark. Most of these names lean on elevation, so they do not test the boundary.
+- **The satellite groups in [pylidarterrain](https://github.com/jborevitz/pylidarterrain) are not species.** "North-facing dry woodland" holds both the candlebarks and a likely snow gum cluster.
+- **Red stringybark (*E. macrorhyncha*)** grows in the north-facing woodland, outside these flights.
+
+To name a tree, photograph its bark, stem and leaf clusters from about 5 to 10 m, from all sides. Those distances have not been tested yet.
+
 ## What is known and what is not
 
 - The pilot confirmed that all four were flown, in this order.
@@ -50,6 +63,7 @@ These flights were higher and faster than the settings in [docs/FLIGHTS.md](../.
 ## Files
 
 - `flights.csv`: one row per flight
+- `species_names.csv`: trees named so far, by crown number
 - `missions/`: DJI Fly plans. To fly one again, rename it to match a dummy plan. **Take off from the same place**: heights count from the launch point. Check trees and power lines first.
 
 Terrain and LiDAR for the property: [pylidarterrain](https://github.com/jborevitz/pylidarterrain).
