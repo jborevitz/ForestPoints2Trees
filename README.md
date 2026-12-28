@@ -21,8 +21,8 @@ This work is part of an ARC Discovery Grant (DP27) to Borevitz, Bragg, Andrew an
 | Site | Surveys | What it shows |
 |---|---|---|
 | **Duffy Ainslie**, Canberra | 23 and 26 December 2026 | Eucalypt woodland. The same trees before and after we improved the flight plan |
+| **Ribbon Oaks**, Avonside NSW | 27 December 2026 | Farm and forest. Photos [lined up with 2018 LiDAR](sites/ribbon-oaks/README.md); no 3D cloud or tree measurements yet |
 | **ANU South Oval**, Canberra | 23 December 2026 | Large trees beside a pond, including the blue-painted tree |
-| **Ribbon Oaks**, Avonside NSW | 27 December 2026 | Four flights over farm and forest, [not processed yet](sites/ribbon-oaks/README.md) |
 
 More sites will be added. Each one gets its own folder in `sites/` and its own tab in the viewer.
 
@@ -48,7 +48,7 @@ The drone, height, overlap and camera angles all changed at once, so this does n
 5. **Measure** each tree and wrap its crown in a 3D object
 6. **View** and compare surveys in the browser
 
-Details, settings and known problems: [docs/METHODS.md](docs/METHODS.md). What to do next: [docs/NEXT_STEPS.md](docs/NEXT_STEPS.md).
+Details, settings and known problems: [docs/METHODS.md](docs/METHODS.md). What to do next: [docs/NEXT_STEPS.md](docs/NEXT_STEPS.md). The overall plan, as a flow chart: [docs/APPROACH.md](docs/APPROACH.md). Where the photos and data go: [docs/DATA.md](docs/DATA.md).
 
 ## Try it
 

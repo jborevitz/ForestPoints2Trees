@@ -1,0 +1,53 @@
+# Hand-off: compare the 2018 LiDAR with the 2026 drone data in 3D
+
+Written 29 December 2026.
+
+## Goal
+
+Add **Ribbon Oaks** to the viewer in `docs/index.html`, as a tab straight after Duffy Ainslie. It should switch between **LiDAR 2018** and **Drone, 27 December 2026** while the camera stays put, the way the two Duffy Ainslie dates do. Fly around, compare, and tap a numbered tree for its details.
+
+## What exists
+
+| What | Where |
+|---|---|
+| Camera positions, 248 photos | `ribbon_oaks_cameras_2026-12-27.csv`, given to Justin on 29 December. If it is not in this folder, ask him to attach it |
+| 2018 LiDAR, clipped to the farm | [pylidarterrain](https://github.com/jborevitz/pylidarterrain), `data/point_clouds/avonside_Berridale201802_ELVIS_clip.laz` |
+| 3,027 crowns | pylidarterrain, `examples/avonside_vegetation/data/avonside_tree_crowns_2018.csv`. **Tree number = row number, starting at 1 after the header** |
+| Species names so far | `species_names.csv` here |
+| Photos | Justin's Mac, `Documents/FarmDroneDec26shots` (forest) and `Documents/FarmDroneDec26shots2` (farm: loose files, plus two zips of originals for numbers 0449 to 0565) |
+
+**Cameras.** Easting and northing are in the LiDAR frame (EPSG:28355) and heights are AHD. `r11` to `r33` is the world-to-camera rotation, so `x_cam = R (X - C)`, with x right, y down, z forward. The lens is OpenCV `k1, k2, p1, p2`, for 4096 x 3072 photos. Everything is already fitted to the LiDAR: do not solve or align it again. Match photos on `dji_number`, because Justin's Mac has two sizes of some photos.
+
+## Suggested order
+
+1. **LiDAR first.** Export the LiDAR alone and get the tab working. This needs no photos.
+2. **Test the drone cloud on a small patch**, about 100 m across, around trees 89, 240 and 112. Show Justin before doing more.
+3. **Then the whole area**, if the patch looks good.
+
+## Things that will catch you out
+
+- **Use one shared centre for both surveys.** `fp2t/web.py` centres each survey on its own points, so the trees would jump when switching. Pass in a common centre and check a tree stays put.
+- **Keep the frame.** Work in EPSG:28355 and AHD. The rest of this repository uses EPSG:32755 for GPS positions, which differs by a metre or two.
+- **Ground:** use LiDAR ground returns (class 2) for both surveys. `cloud.ground_surface` was tuned for flat parkland and this site is steep.
+- **`fp2t/dense.py` is tuned for 38 m above ground.** These flights are at about 66 m (farm) and 99 m (forest). `max_range=42`, `max_tree=22`, `tol`, `voxel` and the photo spacing in `neighbours` all need to grow. The tallest crown here was 37 m in 2018, and `cloud.clean` drops everything above 24 m.
+- **`Survey.neighbours` needs each photo's pitch and yaw.** Work them out from the rotation. The recorded yaw is about 16 degrees off in the forest.
+- **Memory:** the Mac has about 16 GB. Ten threads at full size ground to a halt; four threads at half size ran well.
+- **The LiDAR has no colour.** Offer height colouring for both. Photo colour on the LiDAR would be 2026 colour on 2018 shapes, so label it if you add it.
+- **LiDAR dates:** the tile name says February 2018. The viewer expects a full date, so give it a label rather than inventing a day.
+- **`build_index.py` needs** `site.json`, `trees.csv` and `measurements.csv`. Do not add `site.json` until the data files are ready, or the viewer lists an empty tab.
+- **File size:** the Duffy file is 13 MB. Aim for about that per survey.
+
+## Do not claim growth yet
+
+The LiDAR has about 0.6 returns per square metre and often misses the treetop. The drone cloud will be far denser. A taller tree in 2026 may just be better sampled. Say so in the viewer, and show heights side by side without calling the difference growth.
+
+## Before publishing
+
+- The page is public. **Crop out the house pad, sheds and vehicles.** Ask Justin before anything goes live.
+- Credit the LiDAR: (c) State of New South Wales (Spatial Services), through ELVIS. It is not covered by this repository's MIT licence. Check the terms allow publishing a thinned copy.
+
+## Done when
+
+- Switching dates keeps the same view, and open ground in the two surveys agrees within about 0.3 m.
+- Trees 89, 240 and 2251 sit under their labels in both.
+- It works on a phone.

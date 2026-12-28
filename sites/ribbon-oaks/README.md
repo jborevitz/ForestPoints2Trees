@@ -1,6 +1,14 @@
 # Ribbon Oaks, Avonside NSW
 
-Four flights with a DJI Mini 5 Pro on 27 December 2026. **The photos have not been processed yet**, so there are no trees or measurements here and the site is not in the viewer.
+Four flights with a DJI Mini 5 Pro on 27 December 2026. **No 3D cloud or tree measurements yet**, so the site is not in the viewer. The next job, a viewer comparing the 2018 LiDAR with these photos, is set out in [HANDOFF.md](HANDOFF.md).
+
+## Lined up with the 2018 LiDAR
+
+Camera positions are solved for 248 of the 259 on-route photos of flights 3 and 4 (166 farm, 82 forest), in one model fitted to the LiDAR ground.
+
+- **Fit on open ground:** typical error about 0.1 m on the farm (59,017 points) and 0.3 m in the forest. The forest has only 453 open-ground points, so it is less certain.
+- **Trees:** 730 LiDAR crowns appear in three or more photos, 678 of them from two or more sides.
+- The house pad photos were left out because of their 2x zoom.
 
 | # | Flight | Time (local) | Camera | Above ground | Speed | Planned time | Planned photos |
 |---|---|---|---|---|---|---|---|

@@ -11,10 +11,10 @@ flowchart LR
     circle["Circle each major tree: exact 3D<br/>shape to compare later flights with"]:::field
     align["Line up every flight,<br/>so a tree keeps one ID"]:::build
     crowns["Photo set for each crown,<br/>from several sides"]:::build
-    sat["Satellite colour: 3 forest<br/>groups, not species"]:::have
-    walk["Walk to named trees: species,<br/>height, leaf and bark"]:::field
+    sat["Satellite colour: season, stress<br/>and microclimate, not species"]:::have
+    walk["Close photos and a walk to<br/>named trees: bark, stem, leaves"]:::field
     species["<b>Species of each crown</b>: snow gum,<br/>candlebark, ribbon gum"]:::build
-    seen["<b>Seen</b>: height, crown,<br/>new leaves, bark peel"]:::build
+    seen["<b>Seen</b>: height, crown,<br/>new leaves, bark peel, stress"]:::build
 
     weather["Daily weather, storm bursts,<br/>soils, LiDAR slopes"]:::have
     logs["Log lines: where, how big,<br/>and the date laid"]:::field
@@ -29,7 +29,8 @@ flowchart LR
     repeat --> align
     circle --> align
     align --> crowns --> species --> seen --> compare
-    sat --> walk --> species
+    sat --> seen
+    walk --> species
     walk --> daesim
     weather --> rain --> terrasim --> daesim
     logs --> rain
