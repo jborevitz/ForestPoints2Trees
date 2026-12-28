@@ -181,26 +181,45 @@ class Sweep:
         top = 3 if len(nb) > 4 else 2 if len(nb) > 2 else 1
         q8 = np.nan_to_num(cv2.resize(ray, (W // 8 + 1, H // 8 + 1), interpolation=cv2.INTER_LINEAR), nan=1e3)
 
+        ys, xs = [np.linspace(0, m, k) for m, k in ((H, q8.shape[0]), (W, q8.shape[1]))]
+
         def one(k):
-            scores = []
+            """Cost of plane k where its height is possible; 2.5 elsewhere."""
+            out = np.full((H, W), 2.5, np.float32)
+            p = c1 + q8 / inv[k]
+            hh = p[..., 2] - s.ground(p[..., 0].ravel(), p[..., 1].ravel()).reshape(p.shape[:2])
+            bad = (hh < -2.5) | (hh > s.max_tree)
+            i, j = np.nonzero(~bad)
+            if not len(i):
+                return out
+            r0, r1 = max(0, int(ys[i.min()]) - 24), min(H, int(ys[i.max()]) + 24)
+            c0, c3 = max(0, int(xs[j.min()]) - 24), min(W, int(xs[j.max()]) + 24)
+            cut, size = np.s_[r0:r1, c0:c3], (c3 - c0, r1 - r0)
+            a1, best = g1[cut], []
             for m, g in zip(nb, gs):
                 R2, c2 = s.cams[m]
                 R, t = R2 @ R1.T, R2 @ (c1 - c2)
-                M = s.K @ (R + np.outer(t, -nv * inv[k])) @ Ki
-                w2 = cv2.warpPerspective(g, M, (W, H), flags=cv2.INTER_LINEAR | cv2.WARP_INVERSE_MAP, borderValue=-1.)
+                M = s.K @ (R + np.outer(t, -nv * inv[k])) @ Ki @ np.array([[1, 0, c0], [0, 1, r0], [0, 0, 1.]])
+                w2 = cv2.warpPerspective(g, M, size, flags=cv2.INTER_LINEAR | cv2.WARP_INVERSE_MAP, borderValue=-1.)
                 ok = cv2.erode((w2 > 0).astype(np.uint8), np.ones((5, 5), np.uint8)) > 0
                 z = 0
                 for w, (m1, s1) in zip(windows, st):
                     m2, s2 = stats(w2, w)
-                    z = z + (cv2.blur(g1 * w2, (w, w)) - m1 * m2) / (s1 * s2)
-                scores.append(np.where(ok, z / len(windows), -.2))
-            a = np.sort(np.stack(scores), 0)
-            p = c1 + q8 / inv[k]
-            hh = p[..., 2] - s.ground(p[..., 0].ravel(), p[..., 1].ravel()).reshape(p.shape[:2])
-            bad = cv2.resize(((hh < -2.5) | (hh > s.max_tree)).astype(np.float32), (W, H), interpolation=cv2.INTER_LINEAR)
-            vol[:, :, k] = 1 - a[-top:].mean(0) + 1.5 * bad
+                    z = z + (cv2.blur(a1 * w2, (w, w)) - m1[cut] * m2) / (s1[cut] * s2)
+                z = np.where(ok, z / len(windows), np.float32(-.2))
+                for q in range(len(best)):                 # keep the `top` best scores, best first
+                    best[q], z = np.maximum(best[q], z), np.minimum(best[q], z)
+                if len(best) < top:
+                    best.append(z)
+            bad = cv2.resize(bad.astype(np.float32), (W, H), interpolation=cv2.INTER_LINEAR)[cut]
+            out[cut] = 1 - sum(best) / top + 1.5 * bad
+            return out
+
+        def block(k):
+            """16 planes at a time: writing them one by one into `vol` is slow."""
+            vol[:, :, k:k + 16] = np.stack([one(i) for i in range(k, min(k + 16, steps))], -1)
         with ThreadPoolExecutor(s.threads) as ex:
-            list(ex.map(one, range(steps)))
+            list(ex.map(block, range(0, steps, 16)))
         S = smooth_cost(vol, threads=s.threads)
         k = S.argmin(2)
         I, J = np.indices(k.shape)

@@ -41,3 +41,9 @@ The 26 December Duffy cloud (13.7 million points) is by far the best data. It sh
 1. Make `sites/<site>/site.json` and `trees.csv` (copy an existing one).
 2. Fly it, then run `scripts/run_survey.py`.
 3. Add the survey to `site.json` and run `scripts/build_index.py`. The new tab appears by itself.
+
+## Independent test: another farm, 22 November 2026
+
+`Documents/DroneCardDec26` on Justin's Mac holds the DJI Mini 4's card. 410 of its photos (`DJI_20261122..._0001_D` onwards, 09:43 to 10:09) are from a different farm at about -36.373, 148.850, roughly 2 km south-east of Berridale by GPS. Justin was not sure of the place, so ask him.
+
+They are a good independent test of this method: a different drone (4032 x 2268 photos), about 25 to 50 m above launch, camera at -75 to -78 degrees, five or more overlapping lines. Nothing has been solved yet. The other 54 photos are from Canberra, 23 December 2026. None of this card is Ribbon Oaks survey photos.
