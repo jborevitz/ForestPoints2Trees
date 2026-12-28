@@ -8,7 +8,15 @@ Add **Ribbon Oaks** to the viewer in `docs/index.html`, as a tab straight after 
 
 ## Progress
 
-**Step 1 is done** (live since 29 December 2026): the LiDAR is in its own tab, with 734 numbered crowns. **Next is step 2, the 100 m patch**, which needs the photos.
+**Step 1 is done** (live since 29 December 2026): the LiDAR is in its own tab, with 734 numbered crowns. **Step 2, the 100 m patch, is built and waiting for Justin's yes** (branch `ribbon-oaks-drone`). Step 3 has not started.
+
+Patch results (E 654205 to 654305, N 5966493 to 5966593, 78 photos, 6.4 million points):
+
+- **Open ground:** drone minus LiDAR is +0.17 m (median of 245 points); 79% are within 0.3 m, and 10% to 90% runs from -0.08 to +0.38 m. Grass and litter may explain some of it. Not tested.
+- **Trees 89, 240 and 112** sit under their numbers, with points over 92 to 95% of the crown circle.
+- `fp2t/sweep.py` is the stereo, `scripts/ribbon_oaks_drone.py` runs it, `scripts/ribbon_oaks_patch.py` makes the review file. It took 18 minutes at 40% photo size with four threads on Justin's Mac (10 cores).
+- A check of `sweep.py` on a made-up forest was started and never finished, and there is no automated test for it yet.
+- Depth maps and the full patch cloud are on the Mac, in the Claude Science work folder, under `.cache`.
 
 - `scripts/ribbon_oaks.py` holds what both surveys must share: one centre, one ground surface (LiDAR class 2), one mapped area and one tree list. Export the drone cloud with `Site(...).export("2026-12-27", ...)` and nothing will move when switching.
 - Checked with a stand-in second survey: the view and labels stay put. `tests/test_core.py` covers the shared centre.
