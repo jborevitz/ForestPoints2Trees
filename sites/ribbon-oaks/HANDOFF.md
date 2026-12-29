@@ -21,7 +21,7 @@ Justin stopped it to board a flight. **99 of 248 photos are done** (192 of 479 m
 - **`fp2t/sweep.py` is fixed:** test heights come from the ground each photo sees, points are 5 m apart, and a photo is used if it sees 400 m2 or more. The old rule (4% of the box) would have used **no photos** on the whole area. `tests/test_sweep.py` tests it on a made-up steep forest.
 - **It matches the approved patch.** Rebuilt from 77 of the 78 photos: trees 89, 112 and 240 are 26.3, 24.5 and 22.3 m, as before. 98% of the live patch's ground points and 96% of its tree points have a new point within 0.3 m. The ground is about 0.06 m lower than before.
 - Photos 558 and 938 are skipped: fewer than two others see the same ground from a useful angle.
-- **Cut at the north fence (Justin, 29 December):** the 2026 cloud stops at `NORTH_FENCE`, so the neighbour's house and shed are not shown. The line was traced on the photos to about 2 m. It removes 3.8 ha and 1 of the 734 numbered trees, none of them named. West of the road it is carried on straight; east of E 654160 the fence is lost under the trees and nothing is cut. **Ask Justin if both ends are right.** Vehicles beside the slab are cut too. The LiDAR tab, already live, is not trimmed. No people were seen in a stitched overhead picture; the photos were not checked one by one.
+- **Cut at the north fence (Justin, 29 December):** the 2026 cloud stops at `NORTH_FENCE`, so the neighbour's house and shed are not shown. The line was traced on the photos to about 2 m. It removes 3.8 ha and 1 of the 734 numbered trees, none of them named. West of the road it is carried on straight; east of E 654160 the fence is lost under the trees and nothing is cut. **Justin approved this cut on 29 December.** Vehicles beside the slab are cut too. The LiDAR tab, already live, is not trimmed. No people were seen in a stitched overhead picture; the photos were not checked one by one.
 
 ### Ask Justin
 
@@ -29,7 +29,7 @@ Justin stopped it to board a flight. **99 of 248 photos are done** (192 of 479 m
 
 ### Photos
 
-- **Master folder:** `RibbonOaks_photos_2026-12-27` in the same work folder. It has the largest copy of all 357 photos found, by flight, with `photo_list.csv`. Every file was checked against its source. Justin will move it to Documents and delete `FarmDroneDec26shots` and `FarmDroneDec26shots2` himself.
+- **Master folder:** `RibbonOaks_photos_2026-12-27` in the same work folder. It has the largest copy of all 357 photos found, by flight, with `photo_list.csv`. Every file was checked against its source. **Clean-up is for the next session:** move the master to Documents, then Justin deletes `FarmDroneDec26shots` and `FarmDroneDec26shots2`. Everything in both, including `part5`, is in the master. Leave `DroneCardDec26` alone: it is another farm.
 - **Still missing:** 0618, 0620 to 0659, 0680 to 0683, 0686, 0688, 0689, 0696 to 0698, 0724, 0739 to 0823, 0826, 0851 to 0856, 0946.
 - **Only small copies:** 94 photos from 0566 to 0738.
 
