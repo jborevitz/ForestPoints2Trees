@@ -26,8 +26,14 @@ BOX = (653600., 654700., 5966200., 5966900.)  # working window, larger than the 
 LIDAR = "2018-02"
 # House pad, loop drive, water tank and parking (from the February 2026 drone scan): not published
 PRIVATE = [(653767., 653884., 5966566., 5966658.)]
-# Built or parked there by December 2026, found by looking down on the drone photos. Never publish
-NOT_PUBLIC_2026 = [(653755., 653822., 5966776., 5966834.),   # second house, shed, tanks, vehicles
+# North fence, traced on the December 2026 photos (EPSG:28355, to about 2 m). The 2026 cloud stops
+# here, so the neighbour's house and shed are not shown. West of the road the line is carried on
+# straight. East of the last point the fence is lost under the trees, so nothing is cut there.
+NORTH_FENCE = [(653600., 5966808.), (653732., 5966770.), (653783., 5966755.), (653818., 5966745.), (653838., 5966739.),
+               (653861., 5966732.), (653884., 5966726.), (653905., 5966720.), (653928., 5966713.), (653973., 5966701.),
+               (654016., 5966688.), (654044., 5966681.), (654091., 5966667.), (654133., 5966655.), (654160., 5966647.)]
+# Other things never to publish from December 2026
+NOT_PUBLIC_2026 = [(653755., 653822., 5966776., 5966834.),   # neighbour's buildings, already north of the fence
                    (653825., 653836., 5966588., 5966600.)]   # vehicles beside the slab
 CELL = 2.
 
@@ -90,8 +96,11 @@ class Site:
         return ok & area[i.clip(0, area.shape[0] - 1), j.clip(0, area.shape[1] - 1)]
 
     def public_2026(s, x, y, pad=False):
-        """What the 2026 drone cloud may show. pad=True adds the house pad, site cut and slab."""
+        """What the 2026 drone cloud may show: nothing north of the fence. pad=True adds the house pad, site cut and slab."""
         ok = s.inside(x, y, s.mapped if pad else s.area)
+        x, y = np.asarray(x, float), np.asarray(y, float)
+        E, N = np.array(NORTH_FENCE).T
+        ok = ok & ~((x < E[-1]) & (y > np.interp(x, E, N)))
         for x0, x1, y0, y1 in NOT_PUBLIC_2026:
             ok = ok & ~((x > x0) & (x < x1) & (y > y0) & (y < y1))
         return ok
