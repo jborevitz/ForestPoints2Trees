@@ -37,7 +37,7 @@ The labels for the septic parts are a reading of the photos. Ask Justin to confi
 
 These would help here most. Numbers are the four digits after the time in the file name.
 
-- **0620 to 0693:** rest of the angled top farm flight
+- **0620 to 0659, 0680 to 0683, 0686, 0688, 0689:** rest of the angled top farm flight (27 others, 0660 to 0693, were found on 29 December)
 - **0001 to 0448:** should include the straight-down top farm flight
 - **0739 to 0823:** by time, more of the house pad flight. 0826 is missing too
 - **0851 to 0856:** not known
@@ -46,7 +46,7 @@ They need cameras solved against the 248 fixed ones, which must not move.
 
 ## Rules
 
-- Keep the second house, its shed, tanks and vehicles, and the vehicles by the slab, out of anything public (`NOT_PUBLIC_2026` in `scripts/ribbon_oaks.py`).
+- Show nothing north of the fence, nor the vehicles by the slab, in anything public (`Site.public_2026` in `scripts/ribbon_oaks.py`).
 - Do not call a height difference erosion until it is larger than the noise in step 2.
 - Ask Justin before publishing.
 

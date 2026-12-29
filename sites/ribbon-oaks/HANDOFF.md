@@ -10,7 +10,7 @@ Justin stopped it to board a flight. **99 of 248 photos are done** (192 of 479 m
 
 1. **Use the same Claude chat.** The finished depth maps are in its Claude Science work folder on RSB-077038 (name ends `55b294887c72`), in `.cache/ribbon/whole/depth`. A new chat gets a different folder and could not open that one the usual way.
 2. Reconnect the Mac, plugged in and awake. Files on disk are kept; anything in memory may be gone.
-3. **Unpack the new photo zip** (about 0660 to 0693) if it is in the master photo folder. Keep the largest copy of each photo and update `photo_list.csv`. These have no solved cameras, so they do not go into this run.
+3. The new photos (`part5`, 27 of 0660 to 0693) are already in the master folder. They have no solved cameras, so they do not go into this run.
 4. Use the master photo folder as the only photo source, because Justin may have deleted the two old ones. It holds all 248 solved photos.
 5. Run `scripts/ribbon_oaks_drone.py` with the output folder `.cache/ribbon/whole`, four threads and `cv2.setNumThreads(1)`. It skips what is done. **Do not change `fp2t/sweep.py` before it finishes**, or old and new depth maps will be mixed. Leave the Mac alone while it runs: other work slowed it by about a quarter.
 6. Run `scripts/ribbon_oaks_whole.py` for the checks and a private review file. It has only been tried on a stand-in cloud. The review file may be about 15 MB.
@@ -21,7 +21,7 @@ Justin stopped it to board a flight. **99 of 248 photos are done** (192 of 479 m
 - **`fp2t/sweep.py` is fixed:** test heights come from the ground each photo sees, points are 5 m apart, and a photo is used if it sees 400 m2 or more. The old rule (4% of the box) would have used **no photos** on the whole area. `tests/test_sweep.py` tests it on a made-up steep forest.
 - **It matches the approved patch.** Rebuilt from 77 of the 78 photos: trees 89, 112 and 240 are 26.3, 24.5 and 22.3 m, as before. 98% of the live patch's ground points and 96% of its tree points have a new point within 0.3 m. The ground is about 0.06 m lower than before.
 - Photos 558 and 938 are skipped: fewer than two others see the same ground from a useful angle.
-- **Crop:** a second house, shed, tanks and vehicles north of the pad were not in the old crop. They are now in `NOT_PUBLIC_2026`, with the vehicles beside the slab. No people were seen in a stitched overhead picture; the photos were not checked one by one.
+- **Cut at the north fence (Justin, 29 December):** the 2026 cloud stops at `NORTH_FENCE`, so the neighbour's house and shed are not shown. The line was traced on the photos to about 2 m. It removes 3.8 ha and 1 of the 734 numbered trees, none of them named. West of the road it is carried on straight; east of E 654160 the fence is lost under the trees and nothing is cut. **Ask Justin if both ends are right.** Vehicles beside the slab are cut too. The LiDAR tab, already live, is not trimmed. No people were seen in a stitched overhead picture; the photos were not checked one by one.
 
 ### Ask Justin
 
@@ -29,8 +29,8 @@ Justin stopped it to board a flight. **99 of 248 photos are done** (192 of 479 m
 
 ### Photos
 
-- **Master folder:** `RibbonOaks_photos_2026-12-27` in the same work folder. It has the largest copy of all 330 photos found, by flight, with `photo_list.csv`. Every file was checked against its source. Justin will move it to Documents and delete `FarmDroneDec26shots` and `FarmDroneDec26shots2` himself.
-- **Still missing:** 0618, 0620 to 0693 (0660 to 0693 on the way), 0696 to 0698, 0724, 0739 to 0823, 0826, 0851 to 0856, 0946.
+- **Master folder:** `RibbonOaks_photos_2026-12-27` in the same work folder. It has the largest copy of all 357 photos found, by flight, with `photo_list.csv`. Every file was checked against its source. Justin will move it to Documents and delete `FarmDroneDec26shots` and `FarmDroneDec26shots2` himself.
+- **Still missing:** 0618, 0620 to 0659, 0680 to 0683, 0686, 0688, 0689, 0696 to 0698, 0724, 0739 to 0823, 0826, 0851 to 0856, 0946.
 - **Only small copies:** 94 photos from 0566 to 0738.
 
 Bare soil and erosion is a separate job, not started: [HANDOFF_GROUND.md](HANDOFF_GROUND.md).
