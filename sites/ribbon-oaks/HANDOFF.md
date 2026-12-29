@@ -1,19 +1,39 @@
 # Hand-off: Ribbon Oaks, 2018 LiDAR against the 2026 drone photos
 
-Updated 29 December 2026, 8:45 am. Everything is on `main`. **Next job: build the drone cloud for the whole area.**
+Updated 29 December 2026, 11:05 am. Everything is on `main`. **Next job: finish the drone cloud for the whole area.**
 
-## Whole-area run, 29 December 2026: in progress
+## Start here: whole-area run, paused at 11:01 am on 29 December 2026
 
-On branch `ribbon-oaks-whole-area`, not yet on `main`. **Nothing new is on the public page.**
+Justin stopped it to board a flight. **99 of 248 photos are done** (192 of 479 million pixels), all checked as complete. About 1 hour of depth maps is left, then joining the points, which has not been timed on the whole area. **Nothing new is on the public page.**
 
-- `fp2t/sweep.py` is fixed: test heights come from the ground each photo sees, points are 5 m apart, and a photo is used if it sees 400 m2 or more. The old rule (4% of the box) would have used **no photos** on the whole area. `tests/test_sweep.py` now tests it on a made-up steep forest.
-- **Patch check passed.** Rebuilt with the whole-area settings from 77 of the 78 photos: trees 89, 112 and 240 are 26.3, 24.5 and 22.3 m, as before. 98% of the live patch's ground points and 96% of its tree points have a new point within 0.3 m. The ground is about 0.06 m lower than before.
-- The run started at 10:32 on Justin's Mac and saves as it goes, in `.cache/ribbon/whole` of the Claude Science work folder ending `55b294887c72`. To carry on after a stop, run `scripts/ribbon_oaks_drone.py` with the same output folder.
-- Then: `scripts/ribbon_oaks_whole.py` makes the checks and a private review file. Show Justin.
-- **Crop:** a second house, shed, tanks and vehicles north of the pad were not in the old crop. They are now in `NOT_PUBLIC_2026`. Justin said on 29 December that the house pad, site cut and slab need not be hidden: `Site.public_2026(pad=True)` shows them. Ask which he wants on the public page.
-- Bare soil and erosion is a separate job: [HANDOFF_GROUND.md](HANDOFF_GROUND.md).
+### To carry on
 
-**Photos.** One master folder now holds the largest copy of all 330 photos found, by flight, with `photo_list.csv`: `RibbonOaks_photos_2026-12-27` in the same work folder. Justin will move it to Documents and then delete the two old folders himself. Still missing: 0618, 0620 to 0693 (some on the way), 0696 to 0698, 0724, 0739 to 0823, 0826, 0851 to 0856, 0946. Only small copies: 94 photos from 0566 to 0738.
+1. **Use the same Claude chat.** The finished depth maps are in its Claude Science work folder on RSB-077038 (name ends `55b294887c72`), in `.cache/ribbon/whole/depth`. A new chat gets a different folder and could not open that one the usual way.
+2. Reconnect the Mac, plugged in and awake. Files on disk are kept; anything in memory may be gone.
+3. **Unpack the new photo zip** (about 0660 to 0693) if it is in the master photo folder. Keep the largest copy of each photo and update `photo_list.csv`. These have no solved cameras, so they do not go into this run.
+4. Use the master photo folder as the only photo source, because Justin may have deleted the two old ones. It holds all 248 solved photos.
+5. Run `scripts/ribbon_oaks_drone.py` with the output folder `.cache/ribbon/whole`, four threads and `cv2.setNumThreads(1)`. It skips what is done. **Do not change `fp2t/sweep.py` before it finishes**, or old and new depth maps will be mixed. Leave the Mac alone while it runs: other work slowed it by about a quarter.
+6. Run `scripts/ribbon_oaks_whole.py` for the checks and a private review file. It has only been tried on a stand-in cloud. The review file may be about 15 MB.
+7. Check open ground across the whole site, and trees 89, 240 and 2251. Look at the cloud from above for vehicles and people. Then show Justin.
+
+### Done and checked
+
+- **`fp2t/sweep.py` is fixed:** test heights come from the ground each photo sees, points are 5 m apart, and a photo is used if it sees 400 m2 or more. The old rule (4% of the box) would have used **no photos** on the whole area. `tests/test_sweep.py` tests it on a made-up steep forest.
+- **It matches the approved patch.** Rebuilt from 77 of the 78 photos: trees 89, 112 and 240 are 26.3, 24.5 and 22.3 m, as before. 98% of the live patch's ground points and 96% of its tree points have a new point within 0.3 m. The ground is about 0.06 m lower than before.
+- Photos 558 and 938 are skipped: fewer than two others see the same ground from a useful angle.
+- **Crop:** a second house, shed, tanks and vehicles north of the pad were not in the old crop. They are now in `NOT_PUBLIC_2026`, with the vehicles beside the slab. No people were seen in a stitched overhead picture; the photos were not checked one by one.
+
+### Ask Justin
+
+- Should the public cloud show the house pad, slab and site cut? He said on 29 December that they need not be hidden: `Site.public_2026(pad=True)` shows them. `ribbon_oaks_whole.py` leaves them out for now.
+
+### Photos
+
+- **Master folder:** `RibbonOaks_photos_2026-12-27` in the same work folder. It has the largest copy of all 330 photos found, by flight, with `photo_list.csv`. Every file was checked against its source. Justin will move it to Documents and delete `FarmDroneDec26shots` and `FarmDroneDec26shots2` himself.
+- **Still missing:** 0618, 0620 to 0693 (0660 to 0693 on the way), 0696 to 0698, 0724, 0739 to 0823, 0826, 0851 to 0856, 0946.
+- **Only small copies:** 94 photos from 0566 to 0738.
+
+Bare soil and erosion is a separate job, not started: [HANDOFF_GROUND.md](HANDOFF_GROUND.md).
 
 The rest of this page was written before the run.
 
@@ -23,7 +43,7 @@ The rest of this page was written before the run.
 |---|---|
 | 1. 2018 LiDAR in its own viewer tab | Done and live: 734 numbered crowns, 27.8 ha |
 | 2. Drone cloud for 100 m around trees 89, 240 and 112 | Done, approved by Justin, live |
-| 3. Drone cloud for the whole area | **Approved by Justin, not started.** Show him the result before it goes public |
+| 3. Drone cloud for the whole area | **Approved by Justin, 99 of 248 photos done.** Show him the result before it goes public |
 
 ## Rules from Justin
 
