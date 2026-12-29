@@ -2,6 +2,21 @@
 
 Updated 29 December 2026, 8:45 am. Everything is on `main`. **Next job: build the drone cloud for the whole area.**
 
+## Whole-area run, 29 December 2026: in progress
+
+On branch `ribbon-oaks-whole-area`, not yet on `main`. **Nothing new is on the public page.**
+
+- `fp2t/sweep.py` is fixed: test heights come from the ground each photo sees, points are 5 m apart, and a photo is used if it sees 400 m2 or more. The old rule (4% of the box) would have used **no photos** on the whole area. `tests/test_sweep.py` now tests it on a made-up steep forest.
+- **Patch check passed.** Rebuilt with the whole-area settings from 77 of the 78 photos: trees 89, 112 and 240 are 26.3, 24.5 and 22.3 m, as before. 98% of the live patch's ground points and 96% of its tree points have a new point within 0.3 m. The ground is about 0.06 m lower than before.
+- The run started at 10:32 on Justin's Mac and saves as it goes, in `.cache/ribbon/whole` of the Claude Science work folder ending `55b294887c72`. To carry on after a stop, run `scripts/ribbon_oaks_drone.py` with the same output folder.
+- Then: `scripts/ribbon_oaks_whole.py` makes the checks and a private review file. Show Justin.
+- **Crop:** a second house, shed, tanks and vehicles north of the pad were not in the old crop. They are now in `NOT_PUBLIC_2026`. Justin said on 29 December that the house pad, site cut and slab need not be hidden: `Site.public_2026(pad=True)` shows them. Ask which he wants on the public page.
+- Bare soil and erosion is a separate job: [HANDOFF_GROUND.md](HANDOFF_GROUND.md).
+
+**Photos.** One master folder now holds the largest copy of all 330 photos found, by flight, with `photo_list.csv`: `RibbonOaks_photos_2026-12-27` in the same work folder. Justin will move it to Documents and then delete the two old folders himself. Still missing: 0618, 0620 to 0693 (some on the way), 0696 to 0698, 0724, 0739 to 0823, 0826, 0851 to 0856, 0946. Only small copies: 94 photos from 0566 to 0738.
+
+The rest of this page was written before the run.
+
 ## Where it is up to
 
 | Step | State |
