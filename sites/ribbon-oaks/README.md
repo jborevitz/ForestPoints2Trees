@@ -1,6 +1,6 @@
 # Ribbon Oaks, Avonside NSW
 
-Four flights with a DJI Mini 5 Pro on 27 December 2026. **The 2018 LiDAR is in the viewer, with a 100 m test patch of the drone cloud.** The rest of the drone cloud is still to come. What is left is in [HANDOFF.md](HANDOFF.md).
+Four flights with a DJI Mini 5 Pro on 27 December 2026. **The 2018 LiDAR and the whole-area drone cloud are both in the viewer.** What is left is in [HANDOFF.md](HANDOFF.md).
 
 ## Lined up with the 2018 LiDAR
 

@@ -1,8 +1,18 @@
 # Hand-off: Ribbon Oaks, 2018 LiDAR against the 2026 drone photos
 
-Updated 29 December 2026, 11:05 am. Everything is on `main`. **Next job: finish the drone cloud for the whole area.**
+Updated 29 December 2026, 11:05 am. Everything is on `main`. **The whole-area drone cloud is finished and live.**
 
-## Start here: whole-area run, paused at 11:01 am on 29 December 2026
+## Done: whole-area drone cloud, live 29 December 2026
+
+- 58.0 million points, 1.1 million shown, from 248 photos. 194 of the 734 numbered trees are measured in `measurements.csv`; the rest have no 2026 height.
+- Checked before publishing (Justin approved the push): nothing north of the fence, nothing in the neighbour or vehicle boxes, tree labels identical to the LiDAR tab. On open ground the shown points sit 0.03 m above the LiDAR (median), 92% within 0.3 m, n = 24,463 LiDAR returns.
+- The house pad, slab and site cut are shown, as Justin allowed on 29 December. Vehicles beside the slab are cut out.
+- The 1 m ground model made from this cloud and the 2018 LiDAR is in pylidarterrain, `data/dem`.
+- Still to do: the photo clean-up, and the missing photos listed below. No drone photos reach the lower creek.
+
+Everything under this line was written before the run finished.
+
+## Older notes: whole-area run, paused at 11:01 am on 29 December 2026
 
 Justin stopped it to board a flight. **99 of 248 photos are done** (192 of 479 million pixels), all checked as complete. About 1 hour of depth maps is left, then joining the points, which has not been timed on the whole area. **Nothing new is on the public page.**
 

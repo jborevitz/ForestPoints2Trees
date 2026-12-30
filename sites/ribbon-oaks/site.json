@@ -7,7 +7,7 @@
  "colour_by": "height",
  "caution": "Height differences are not growth. The LiDAR is sparse (about 0.6 points per square metre) and misses treetops, so the same tree can look taller in a denser survey.",
  "unnamed": "Species not named yet.",
- "credit": "2018 LiDAR: © State of New South Wales (Spatial Services, a business unit of the Department of Customer Service NSW), through ELVIS, cropped and reformatted here. For current information go to spatial.nsw.gov.au. Species names are from drone photos and have not been checked on the ground. The house pad is left out.",
+ "credit": "2018 LiDAR: © State of New South Wales (Spatial Services, a business unit of the Department of Customer Service NSW), through ELVIS, cropped and reformatted here. For current information go to spatial.nsw.gov.au. Species names are from drone photos and have not been checked on the ground. The house pad is left out of the 2018 LiDAR only.",
  "surveys": [
   {
    "date": "2018-02",
@@ -18,7 +18,7 @@
    "date": "2026-12-27",
    "label": "Drone, 27 December 2026",
    "drone": "DJI Mini 5 Pro",
-   "note": "Test patch only, 100 m across, from 78 angled photos. The rest of the site is still to come."
+   "note": "Whole area, from 248 angled photos. It stops at the north fence."
   }
  ]
 }
